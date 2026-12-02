@@ -1,0 +1,10 @@
+.gradle/
+build/
+.kotlin/
+.idea/
+*.iml
+.DS_Store
+
+# Puzzle inputs are personal; keep sample inputs in version control.
+src/main/resources/2026/day*.txt
+!src/main/resources/2026/day*.sample.txt
