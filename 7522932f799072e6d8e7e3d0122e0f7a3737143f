@@ -1,0 +1,16 @@
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day02.kt
+  h_b6e8caf18540da 4-13,16-54,56-57
+advent_of_code/2026-kotlin/src/main/resources/2026/day02.sample.txt
+  h_b6e8caf18540da 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3d2a95523116e9a61b128b1385772369e6e5559a",
+  "prompts": {},
+  "humans": {
+    "h_b6e8caf18540da": {
+      "author": "Ignacio Casso <ignacio.casso@mailbox.org>"
+    }
+  }
+}
