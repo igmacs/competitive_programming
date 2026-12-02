@@ -1,1 +1,21 @@
-# Replace this with the sample input from the Day 1 puzzle.
+57
+57
+55
+57
+76
+78
+57
+45
+43
+78
+43
+76
+43
+78
+57
+45
+57
+76
+43
+43
+76
