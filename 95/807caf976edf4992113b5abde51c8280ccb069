@@ -1,12 +1,13 @@
-advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day01.kt
-  h_b6e8caf18540da 6-18,20
 advent_of_code/2026-kotlin/src/main/resources/2026/day01.sample.txt
   h_b6e8caf18540da 1-21
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day01.kt
+  h_b6e8caf18540da 6-18,20-21
+  h_b6e8caf18540da 22-32
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.5",
-  "base_commit_sha": "a5d1e0586d0d73a321a75754c9f8021c30490f2c",
+  "base_commit_sha": "95807caf976edf4992113b5abde51c8280ccb069",
   "prompts": {},
   "humans": {
     "h_b6e8caf18540da": {
