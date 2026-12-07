@@ -1,0 +1,14 @@
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day06.kt
+  h_b6e8caf18540da 18,53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "31423085c3b2f23c9689be43d114fea9e65ef486",
+  "prompts": {},
+  "humans": {
+    "h_b6e8caf18540da": {
+      "author": "Ignacio Casso <ignacio.casso@mailbox.org>"
+    }
+  }
+}
