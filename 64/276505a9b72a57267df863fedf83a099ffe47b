@@ -1,11 +1,11 @@
 advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day06.kt
-  h_b6e8caf18540da 9-12,14,16-20,24,59,68,73,78-79,144-151
-  h_b6e8caf18540da 67,75-77
+  h_b6e8caf18540da 19-30,32,67,75-76,81,83-87
+  h_b6e8caf18540da 17-18
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.7",
-  "base_commit_sha": "a4ca08d38244ec4037a3bfe680fe2ee156bba8fc",
+  "base_commit_sha": "64276505a9b72a57267df863fedf83a099ffe47b",
   "prompts": {},
   "humans": {
     "h_b6e8caf18540da": {
