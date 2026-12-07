@@ -6,7 +6,7 @@ advent_of_code/2026-kotlin/src/main/resources/2026/day06.sample.txt
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.7",
-  "base_commit_sha": "95b77dd02523d299451579e6a967725c137cb3e6",
+  "base_commit_sha": "58054c70cfb05e8d6a65ce00fbc8f7403fdb9c46",
   "prompts": {},
   "humans": {
     "h_b6e8caf18540da": {
