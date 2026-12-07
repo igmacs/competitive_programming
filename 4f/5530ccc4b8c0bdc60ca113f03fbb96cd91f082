@@ -1,0 +1,17 @@
+advent_of_code/2026-kotlin/src/main/resources/2026/day06.sample.txt
+  h_b6e8caf18540da 1-7
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day06.kt
+  h_b6e8caf18540da 3-4,8-39,42-46,49-155,157-158
+  h_b6e8caf18540da 40-41,47-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4f5530ccc4b8c0bdc60ca113f03fbb96cd91f082",
+  "prompts": {},
+  "humans": {
+    "h_b6e8caf18540da": {
+      "author": "Ignacio Casso <ignacio.casso@mailbox.org>"
+    }
+  }
+}
