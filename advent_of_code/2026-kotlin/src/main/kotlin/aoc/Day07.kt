@@ -1,12 +1,17 @@
 package aoc
 
+import kotlin.math.abs
+import kotlin.math.round
+
 object Day07 : Day {
     override val number = 7
 
     data class Point( // used both for points and vectors
-        val x: Int,
-        val y: Int,
+        val x: Double,
+        val y: Double,
     ) {
+        constructor(x: Int, y: Int) : this(x.toDouble(), y.toDouble())
+
         operator fun plus(other: Point) = Point(x + other.x, y + other.y)
 
         operator fun minus(other: Point) = Point(x - other.x, y - other.y)
@@ -14,16 +19,28 @@ object Day07 : Day {
         operator fun unaryMinus() = Point(-x, -y)
 
         operator fun div(factor: Int) = Point(x / factor, y / factor)
+
+        operator fun div(factor: Double) = Point(x / factor, y / factor)
+
+        operator fun times(factor: Double) = Point(x * factor, y * factor)
     }
 
     sealed interface Instruction {
         fun follow(): Point?
+
+        fun toEquation(target: Location): Equation?
     }
 
     data class At(
         val coordinates: Point,
     ) : Instruction {
         override fun follow(): Point? = coordinates
+
+        override fun toEquation(target: Location): Equation =
+            Equation(
+                coefficients = mapOf(target.id to 1.0),
+                constant = coordinates,
+            )
     }
 
     data class From(
@@ -31,6 +48,16 @@ object Day07 : Day {
         val vector: Point,
     ) : Instruction {
         override fun follow(): Point? = reference.locate()?.plus(vector)
+
+        override fun toEquation(target: Location): Equation =
+            Equation(
+                coefficients =
+                    mapOf(
+                        target.id to 1.0,
+                        reference.id to -1.0,
+                    ),
+                constant = vector,
+            )
     }
 
     data class Between(
@@ -42,6 +69,17 @@ object Day07 : Day {
             val pointB = locationB.locate() ?: return null
             return (pointA + pointB) / 2
         }
+
+        override fun toEquation(target: Location): Equation =
+            Equation(
+                coefficients =
+                    mapOf(
+                        locationA.id to 1.0,
+                        locationB.id to 1.0,
+                        target.id to -2.0,
+                    ),
+                constant = Point(0.0, 0.0),
+            )
     }
 
     data class OpposedTo(
@@ -53,6 +91,9 @@ object Day07 : Day {
             val opposed = other.locate() ?: return null
             return middle + (middle - opposed)
         }
+
+        override fun toEquation(target: Location): Equation? = null // This instruction always come from a between
+        // instruction so it would be duplicated
     }
 
     class Location(
@@ -66,6 +107,10 @@ object Day07 : Day {
 
         fun addInstruction(instruction: Instruction) {
             instructions += instruction
+        }
+
+        fun setCoordinates(coordinates: Point) {
+            this.coordinates = coordinates
         }
 
         fun locate(): Point? {
@@ -86,9 +131,29 @@ object Day07 : Day {
             }
             return null
         }
+
+        fun toEquations(): List<Equation> {
+            val equations =
+                instructions
+                    .mapNotNull { it.toEquation(this) }
+
+            val point = coordinates ?: return equations
+
+            return equations +
+                Equation(
+                    coefficients = mapOf(id to 1.0),
+                    constant = point,
+                )
+        }
     }
 
     override fun part1(input: List<String>): String {
+        val locations = parseLocations(input)
+        return locations["SHOVEL"]?.locate()?.toString() ?: "Shovel not found"
+    }
+
+    private fun parseLocations(input: List<String>): Map<String, Location> {
+
         val atRegex = Regex("at (-?\\d+),(-?\\d+)")
         val fromRegex = Regex("([+-]?\\d+),([+-]?\\d+) from (\\w+)")
         val betweenRegex = Regex("between (\\w+) and (\\w+)")
@@ -131,8 +196,85 @@ object Day07 : Day {
             }
         }
 
-        return locations["SHOVEL"]?.locate()?.toString() ?: "Shovel not found"
+        return locations
     }
 
-    override fun part2(input: List<String>): String = "Unimplemented"
+    override fun part2(input: List<String>): String {
+        val locations = parseLocations(input)
+
+        val equations =
+            locations
+                .values
+                .flatMap { it.toEquations() }
+
+        val solution = solveLinearEquations(equations)
+
+        solution.entries.forEach { (id, v) -> locations[id]?.setCoordinates(v) }
+
+        return locations["X"]
+            ?.locate()
+            ?.let { (x, y) -> Pair(round(x).toInt(), round(y).toInt()) }
+            ?.toString() ?: "X not found"
+    }
+
+    class Equation(
+        coefficients: Map<String, Double>,
+        constant: Point,
+    ) {
+        private val coefficients = coefficients.toMutableMap()
+
+        var constant: Point = constant
+            private set
+
+        private fun isZero(value: Double): Boolean = abs(value) < 0.001
+
+        fun firstNonZeroCoefficient(): String? =
+            coefficients.entries
+                .firstOrNull { (_, coefficient) -> !isZero(coefficient) }
+                ?.key
+
+        fun reduce(
+            variable: String,
+            pivot: Equation,
+        ) {
+            if (!coefficients.containsKey(variable)) {
+                return
+            }
+
+            val pivotCoefficient = pivot.coefficients.getValue(variable)
+            val factor = coefficients.getValue(variable) / pivotCoefficient
+
+            pivot.coefficients.forEach { (id, coefficient) ->
+                coefficients[id] =
+                    coefficients.getOrDefault(id, 0.0) - factor * coefficient
+            }
+            constant -= pivot.constant * factor
+        }
+
+        fun getSolution(): Pair<String, Point>? {
+            val (id, coefficient) =
+                coefficients.entries
+                    .filter { (_, value) -> !isZero(value) }
+                    .singleOrNull()
+                    ?: return null
+
+            return id to constant / coefficient
+        }
+    }
+
+    private fun solveLinearEquations(equations: List<Equation>): Map<String, Point> {
+        for (equation in equations) {
+            val variable = equation.firstNonZeroCoefficient() ?: continue
+
+            for (eq in equations) {
+                if (eq !== equation) {
+                    eq.reduce(variable, equation)
+                }
+            }
+        }
+
+        return equations
+            .mapNotNull { it.getSolution() }
+            .associate { (id, coordinates) -> id to coordinates }
+    }
 }
