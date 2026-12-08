@@ -1,0 +1,35 @@
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day07.kt
+  s_e4c369247ed3f1::t_caf21420c4c1be 50-52
+  s_e4c369247ed3f1::t_8b7bbd6bcee1ce 70-72
+  s_e4c369247ed3f1::t_d09899b3915fd0 73,77-78
+  s_e4c369247ed3f1::t_c544dbfa248d0e 40-41
+  s_e4c369247ed3f1::t_a95869b8e9864d 37-39
+  s_e4c369247ed3f1::t_6a223c3f7e79c9 53-57
+  s_e4c369247ed3f1::t_fac07b3814e255 58,79,134-135,139-142,200
+  s_e4c369247ed3f1::t_96a19cb282345d 199,217-218,220,222-224,226-229,231-239,244-248,255
+  h_ef1360ede290d4 3-4,9-10,12-13,21-24,29-30,42,74-76,91-94,110-113,132-133,136-138,143,147-155,198,201-213,216,219,221,225,230,240-243,249-254,256-278
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "78cb20529bfbfd4174d183f276f901412798a997",
+  "prompts": {},
+  "humans": {
+    "h_b6e8caf18540da": {
+      "author": "Ignacio Casso <ignacio.casso@mailbox.org>"
+    },
+    "h_ef1360ede290d4": {
+      "author": "Ignacio Casso <ignacio.casso@vonage.com>"
+    }
+  },
+  "sessions": {
+    "s_e4c369247ed3f1": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_7078579f-8f18-4a6d-8ef1-a7e3465aa2c2",
+        "model": "auto"
+      },
+      "human_author": null
+    }
+  }
+}
