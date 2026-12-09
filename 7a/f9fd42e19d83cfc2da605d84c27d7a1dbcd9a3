@@ -1,0 +1,14 @@
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day07.kt
+  h_ef1360ede290d4 7-8,10-11,16,72,87-89,99-101,107-116,162-163,166,171-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7af9fd42e19d83cfc2da605d84c27d7a1dbcd9a3",
+  "prompts": {},
+  "humans": {
+    "h_ef1360ede290d4": {
+      "author": "Ignacio Casso <ignacio.casso@vonage.com>"
+    }
+  }
+}
