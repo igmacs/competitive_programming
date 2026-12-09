@@ -1,0 +1,72 @@
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day09.kt
+  s_9aa5ebcc80dbd2::t_7a3ae39bb73630 101
+  s_9aa5ebcc80dbd2::t_27349a3525ba9b 193,202-203,208-209
+  s_04dd230f52d5e9::t_6aca55e1e36faa 433-434
+  s_04dd230f52d5e9::t_79aa465ae42179 474
+  s_04dd230f52d5e9::t_14ac5e2ccb6ada 85,245,250,314-317,475-476
+  s_9aa5ebcc80dbd2::t_613119dadc104b 301-304,308-311
+  s_9aa5ebcc80dbd2::t_ef50ab66ff32bf 165,172,188,235-236
+  s_04dd230f52d5e9::t_8bad5a8100016d 125,287
+  s_9aa5ebcc80dbd2::t_8cf1c699325e83 428,431
+  s_04dd230f52d5e9::t_278875670c0160 86
+  s_9aa5ebcc80dbd2::t_ab070ece148a49 100,130,187,305,312,319-322,324,326-385,387-394,398-401
+  s_9aa5ebcc80dbd2::t_87ae113f3cc73d 219
+  s_9aa5ebcc80dbd2::t_68f8ac7847d02e 11
+  s_9aa5ebcc80dbd2::t_d773b528245589 22-27
+  s_9aa5ebcc80dbd2::t_c270b9d7d39b78 323,325
+  s_04dd230f52d5e9::t_5a5a7757420b4d 435-437,464-466
+  s_9aa5ebcc80dbd2::t_e9f974316e167e 102-117,124,126-129
+  s_04dd230f52d5e9::t_e0a6f57c6daccf 402,410,432
+  s_9aa5ebcc80dbd2::t_718505ff021f3e 29
+  s_9aa5ebcc80dbd2::t_5e4db5f67460d2 132
+  s_9aa5ebcc80dbd2::t_edbe49a3e4b23a 173-185,189-192,194-198,200-201,204-207,210-218,221-229,232,234,237-241
+  s_9aa5ebcc80dbd2::t_4a3da0cbd01581 16-19
+  s_9aa5ebcc80dbd2::t_00ce154ca7e06e 404
+  s_9aa5ebcc80dbd2::t_5623cd40d850bd 77-78,80-81
+  h_ef1360ede290d4 71-75,82-84,143,220,249,251,253,260-273,275-281,289-299,306,408-409,411-413,415,418-420,427,438-463
+  s_04dd230f52d5e9::t_4a4b3c967be920 21
+  s_9aa5ebcc80dbd2::t_9ad7006c912ee0 69-70,76,79
+  s_9aa5ebcc80dbd2::t_7dba343020a489 6-10,12-15
+  s_9aa5ebcc80dbd2::t_89ddcabaca5412 423
+  s_9aa5ebcc80dbd2::t_fa46e6a187dca0 118-121,133-136
+  s_9aa5ebcc80dbd2::t_fbcb704a1fc9fa 407,426
+  s_04dd230f52d5e9::t_9faa9ea1bb0475 28,274,403,405-406,414,422,424-425
+  s_04dd230f52d5e9::t_caf9dea07480a6 20,255,300,307,313,421,467-473
+  s_9aa5ebcc80dbd2::t_a88400adf9514f 429-430
+  s_9aa5ebcc80dbd2::t_f771c93b8e4090 145-164,166-171,186,199,230-231,233
+  h_ef1360ede290d4 318
+advent_of_code/2026-kotlin/src/main/resources/2026/day09.sample.txt
+  h_ef1360ede290d4 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f9d04fcfffa05cf7359c63c2060fd051b7e757c1",
+  "prompts": {},
+  "humans": {
+    "h_b6e8caf18540da": {
+      "author": "Ignacio Casso <ignacio.casso@mailbox.org>"
+    },
+    "h_ef1360ede290d4": {
+      "author": "Ignacio Casso <ignacio.casso@vonage.com>"
+    }
+  },
+  "sessions": {
+    "s_04dd230f52d5e9": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_356f313e-5998-486d-9d87-c3c1908676e8",
+        "model": "auto"
+      },
+      "human_author": null
+    },
+    "s_9aa5ebcc80dbd2": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_0cc1c8d2-cf13-4b3a-897d-5e353723cbb0",
+        "model": "auto"
+      },
+      "human_author": null
+    }
+  }
+}
