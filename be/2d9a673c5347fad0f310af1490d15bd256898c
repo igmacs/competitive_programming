@@ -1,0 +1,78 @@
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day09.kt
+  h_ef1360ede290d4 71-75,82-84,221,248-250,252,254,260-274,276-280,289-300,304,313,399-400,402-404,406,408-411,417,428-453
+  s_9aa5ebcc80dbd2::t_e2f4bfdea36a0c 160-161
+  s_9aa5ebcc80dbd2::t_d773b528245589 22-27
+  s_9aa5ebcc80dbd2::t_fbcb704a1fc9fa 398,416
+  s_9aa5ebcc80dbd2::t_e013bccfb04312 77,79-80
+  s_9aa5ebcc80dbd2::t_5e4db5f67460d2 132
+  s_9aa5ebcc80dbd2::t_f2c498cc861b79 123-124,129
+  s_04dd230f52d5e9::t_6aca55e1e36faa 423-424
+  s_9aa5ebcc80dbd2::t_c270b9d7d39b78 318,320
+  s_9aa5ebcc80dbd2::t_87ae113f3cc73d 220
+  s_04dd230f52d5e9::t_5a5a7757420b4d 425-427,454-456
+  s_04dd230f52d5e9::t_9faa9ea1bb0475 28,275,394,396-397,412,414-415
+  s_9aa5ebcc80dbd2::t_edbe49a3e4b23a 174-186,190-193,195-199,201-202,205-208,211-219,222-230,233,235,238-240
+  s_04dd230f52d5e9::t_79aa465ae42179 405,477,493
+  s_9aa5ebcc80dbd2::t_7dba343020a489 6-10,12-15
+  s_9aa5ebcc80dbd2::t_8cf1c699325e83 418,421
+  s_9aa5ebcc80dbd2::t_5623cd40d850bd 78,81
+  s_04dd230f52d5e9::t_278875670c0160 86
+  s_9aa5ebcc80dbd2::t_cf255197846436 131
+  s_04dd230f52d5e9::t_14ac5e2ccb6ada 85,310-312
+  s_9aa5ebcc80dbd2::t_68f8ac7847d02e 11
+  s_9aa5ebcc80dbd2::t_e9f974316e167e 102-110,112-117,126-128
+  s_9aa5ebcc80dbd2::t_9ad7006c912ee0 69-70,76
+  s_9aa5ebcc80dbd2::t_fa46e6a187dca0 118-121,133-135
+  s_04dd230f52d5e9::t_8bad5a8100016d 125,288
+  s_9aa5ebcc80dbd2::t_00ce154ca7e06e 395
+  s_9aa5ebcc80dbd2::t_4a3da0cbd01581 16-19
+  s_04dd230f52d5e9::t_4a4b3c967be920 21
+  s_9aa5ebcc80dbd2::t_f771c93b8e4090 145-159,162-165,167-172,187,200,231-232,234
+  s_04dd230f52d5e9::t_caf9dea07480a6 20,305,457-464,466,470-476
+  s_9aa5ebcc80dbd2::t_7a3ae39bb73630 101
+  s_9aa5ebcc80dbd2::t_ab070ece148a49 100,122,142,144,188,244,259,286,301,303,307-309,314-317,319,321-393,407,480-484,491-492
+  s_9aa5ebcc80dbd2::t_ef50ab66ff32bf 166,173,189,236-237
+  s_9aa5ebcc80dbd2::t_27349a3525ba9b 194,203-204,209-210
+  s_9aa5ebcc80dbd2::t_7d098eede23ada 302,306
+  s_04dd230f52d5e9::t_e0a6f57c6daccf 401,422
+  s_9aa5ebcc80dbd2::t_a88400adf9514f 419-420
+  s_9aa5ebcc80dbd2::t_89ddcabaca5412 413
+  s_9aa5ebcc80dbd2::t_718505ff021f3e 29
+  s_9aa5ebcc80dbd2::t_66d888f3f4a906 485-490
+  s_04dd230f52d5e9::t_550b113baee54b 494-496
+  h_ef1360ede290d4 478-479,497-498
+advent_of_code/2026-kotlin/src/main/resources/2026/day09.sample.txt
+  h_ef1360ede290d4 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f96f3eb8c272900fe3c7b972b554d9bce2cfe0f9",
+  "prompts": {},
+  "humans": {
+    "h_b6e8caf18540da": {
+      "author": "Ignacio Casso <ignacio.casso@mailbox.org>"
+    },
+    "h_ef1360ede290d4": {
+      "author": "Ignacio Casso <ignacio.casso@vonage.com>"
+    }
+  },
+  "sessions": {
+    "s_04dd230f52d5e9": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_356f313e-5998-486d-9d87-c3c1908676e8",
+        "model": "auto"
+      },
+      "human_author": null
+    },
+    "s_9aa5ebcc80dbd2": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_0cc1c8d2-cf13-4b3a-897d-5e353723cbb0",
+        "model": "auto"
+      },
+      "human_author": null
+    }
+  }
+}
