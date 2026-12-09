@@ -1,0 +1,20 @@
+advent_of_code/2026-kotlin/src/main/resources/2026/day09.sample.txt
+  h_ef1360ede290d4 1-10
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day09.kt
+  h_ef1360ede290d4 6-10,12-86,88-89,91-115
+  h_ef1360ede290d4 87,90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2691c47c3ce5b140dcc00347dfa5c00dedbc696c",
+  "prompts": {},
+  "humans": {
+    "h_b6e8caf18540da": {
+      "author": "Ignacio Casso <ignacio.casso@mailbox.org>"
+    },
+    "h_ef1360ede290d4": {
+      "author": "Ignacio Casso <ignacio.casso@vonage.com>"
+    }
+  }
+}
