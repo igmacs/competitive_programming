@@ -1,15 +1,19 @@
 advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day07.kt
-  h_b6e8caf18540da 65,67-69,75-76,78-97
-  h_b6e8caf18540da 6-10,12-64,66,70-74,77
+  h_b6e8caf18540da 6-10,12-58,60-63,65-99
+  h_ef1360ede290d4 59,64
+  h_ef1360ede290d4 100-137
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.7",
-  "base_commit_sha": "443e6af9cb5468c76b2c702c7f3b1bb6f5bca840",
+  "base_commit_sha": "5b4c3da801b9400f96aea4a1d598159a3f082493",
   "prompts": {},
   "humans": {
     "h_b6e8caf18540da": {
       "author": "Ignacio Casso <ignacio.casso@mailbox.org>"
+    },
+    "h_ef1360ede290d4": {
+      "author": "Ignacio Casso <ignacio.casso@vonage.com>"
     }
   }
 }
