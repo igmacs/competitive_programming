@@ -1,0 +1,91 @@
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day09.kt
+  s_93d2534fd6b02d::t_75d5dd88e514f5 118,125-128,131-133,136-143
+  s_15901cb0817ec5::t_8b2870a1776bda 76,92
+  s_15901cb0817ec5::t_7795b8e78442d3 11-12,14-17
+  s_93d2534fd6b02d::t_c5db34000a4fbc 198
+  s_93d2534fd6b02d::t_f4c77f3fc8bff5 220,225
+  s_15901cb0817ec5::t_28e809dd41a4f8 91,182-183,219
+  s_93d2534fd6b02d::t_0ad036ed66d9bb 270-272
+  s_93d2534fd6b02d::t_ec3231e1da9314 57-59,72-74
+  s_93d2534fd6b02d::t_b408d7722c2be5 190
+  s_93d2534fd6b02d::t_9c968bfe2bda86 129
+  s_15901cb0817ec5::t_4724e86c8b0bad 159,166,168-172,281,288
+  s_93d2534fd6b02d::t_1454c75b0a1748 47,93,208,236,259
+  s_93d2534fd6b02d::t_cc153c0c162d0c 122
+  s_15901cb0817ec5::t_6f75726ece32ff 3
+  s_15901cb0817ec5::t_ea1ba99706ec5d 110-112,216
+  s_93d2534fd6b02d::t_a4539580e46bef 201,233,235,249,251
+  s_15901cb0817ec5::t_4537a845d4e69c 77-79,88-90,194
+  s_93d2534fd6b02d::t_480ec0285f1c92 75,202
+  s_93d2534fd6b02d::t_49a82a617b35ef 149
+  s_93d2534fd6b02d::t_9139ae03855153 207
+  s_93d2534fd6b02d::t_70fbf727d0a354 218,255
+  s_15901cb0817ec5::t_50bd67bc5f3e7a 5
+  s_93d2534fd6b02d::t_005e8b21e64e6a 157,188,234,252,279
+  s_93d2534fd6b02d::t_8429b7cb044f7c 121,210,269
+  s_93d2534fd6b02d::t_b3e8d3b573b2df 209
+  s_15901cb0817ec5::t_aff501b09f001e 4
+  s_93d2534fd6b02d::t_1c389cad46eabd 199
+  s_93d2534fd6b02d::t_1cf7b0f40e17d2 151-152,211,273-274
+  s_93d2534fd6b02d::t_2ec194c6cf79ab 192-193
+  s_15901cb0817ec5::t_c169495149d367 221
+  h_ef1360ede290d4 52,60-71,80-87,94-106,161,177-179,187,254,265
+  s_15901cb0817ec5::t_28d4cc5bbdb4a6 153-156,162,262-263,278,284
+  s_93d2534fd6b02d::t_9bdcfc7a444d56 230,266
+  s_93d2534fd6b02d::t_7041eeb582f07d 237-240,246-248,282
+  s_93d2534fd6b02d::t_98b85e08a4de26 45-46
+  s_93d2534fd6b02d::t_9b6d87c85e48a5 49-51,53-55
+  s_93d2534fd6b02d::t_5ff3049d3fad7e 108-109,113-115,117,119-120,123-124,130,135,160,181,212,214,228,232
+  s_93d2534fd6b02d::t_a7c9d409e5d61b 48,56
+  s_93d2534fd6b02d::t_4654cf297fe967 107
+  s_93d2534fd6b02d::t_7f7f8f4041983c 145
+  s_15901cb0817ec5::t_b1deccaf6415fb 163-165,285-287
+  s_93d2534fd6b02d::t_c7eb755ea82603 116
+  s_93d2534fd6b02d::t_af3dc1d3ff1fa0 176,200
+  s_93d2534fd6b02d::t_ecc0501e747f0b 189
+  s_93d2534fd6b02d::t_adc1515b14d6a7 213,289
+  s_93d2534fd6b02d::t_90f11d9a3a12cc 261
+  s_93d2534fd6b02d::t_dc3880cedb087e 134
+  s_93d2534fd6b02d::t_c15128a62716a3 144,191,217,229
+  s_93d2534fd6b02d::t_352dea0f133d91 231
+  s_15901cb0817ec5::t_33085e2af385b3 175,180
+  s_93d2534fd6b02d::t_7232641f1d6482 203
+  s_93d2534fd6b02d::t_fa602dcd943789 260
+  s_93d2534fd6b02d::t_2668017d311532 267
+  s_93d2534fd6b02d::t_042d82ce4a5a5d 146-148,150
+  s_93d2534fd6b02d::t_66e95d06c5556e 204
+  s_93d2534fd6b02d::t_0de09f5467d791 223-224
+  s_93d2534fd6b02d::t_e6237850c1d91d 226-227
+  s_15901cb0817ec5::t_a8c7e81e9db095 277
+  s_93d2534fd6b02d::t_b8df4526b304e9 290-291
+  h_ef1360ede290d4 184-186,280,283,295
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4a56ab89d90e772eb58ae4d583aa8319664223bf",
+  "prompts": {},
+  "humans": {
+    "h_ef1360ede290d4": {
+      "author": "Ignacio Casso <ignacio.casso@vonage.com>"
+    }
+  },
+  "sessions": {
+    "s_15901cb0817ec5": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_ce404db6-f897-4406-86fd-9e48e52b4886",
+        "model": "auto"
+      },
+      "human_author": null
+    },
+    "s_93d2534fd6b02d": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_6f953242-dea0-4336-b2e8-57fcbf4cd4f4",
+        "model": "auto"
+      },
+      "human_author": null
+    }
+  }
+}
