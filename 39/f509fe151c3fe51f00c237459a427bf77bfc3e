@@ -1,12 +1,12 @@
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day09.kt
+  h_ef1360ede290d4 6-14,16-137
 advent_of_code/2026-kotlin/src/main/resources/2026/day09.sample.txt
   h_ef1360ede290d4 1-10
-advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day09.kt
-  h_ef1360ede290d4 6-10,12-114
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.7",
-  "base_commit_sha": "3b4553d67dbb3b82a225884b7c995daa9190cfdb",
+  "base_commit_sha": "39f509fe151c3fe51f00c237459a427bf77bfc3e",
   "prompts": {},
   "humans": {
     "h_b6e8caf18540da": {
