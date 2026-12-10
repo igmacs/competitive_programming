@@ -17,3 +17,19 @@ advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day09.kt
     }
   }
 }
+
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day07.kt
+  h_b6e8caf18540da 98,100,115-116,118-133,134,139,149
+  h_b6e8caf18540da 9,12,15,17-18,26-27,29,32-33,35-36,44-45,47,49,61-62,64,66,71,83-84,86,88,93,97,101,114,117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fa4d8cb1edba723c102b35362956868cc6210afd",
+  "prompts": {},
+  "humans": {
+    "h_b6e8caf18540da": {
+      "author": "Ignacio Casso <ignacio.casso@mailbox.org>"
+    }
+  }
+}
