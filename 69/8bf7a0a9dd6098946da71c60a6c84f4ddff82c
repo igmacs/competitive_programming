@@ -1,13 +1,20 @@
-advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day09.kt
-  h_ef1360ede290d4 48-57,71,73,80,100,103,110,114-116,118,120,125-126,128-130,134,140-164,166,172-206,209-226
-  h_ef1360ede290d4 165,167-171
 advent_of_code/2026-kotlin/src/main/resources/2026/day09.sample.txt
   h_ef1360ede290d4 1-6
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day09.kt
+  s_04dd230f52d5e9::t_8bad5a8100016d 87,95,117-125
+  s_04dd230f52d5e9::t_e0a6f57c6daccf 186,188,199
+  h_ef1360ede290d4 67-76,90,92,100,131,134,141,145-147,149,151,156-157,159-161,165,171-185,187,189-196,198,238-239,242-259
+  s_04dd230f52d5e9::t_caf9dea07480a6 197,236-237
+  s_04dd230f52d5e9::t_9faa9ea1bb0475 8-26,126,203
+  s_04dd230f52d5e9::t_05a42f07c6dc87 127
+  s_04dd230f52d5e9::t_6aca55e1e36faa 200-202
+  s_04dd230f52d5e9::t_5a5a7757420b4d 204-206,233-235
+  h_ef1360ede290d4 207-232
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.7",
-  "base_commit_sha": "4ad51d4baa02c3fbfcc7019a099af5aa337fd0cc",
+  "base_commit_sha": "698bf7a0a9dd6098946da71c60a6c84f4ddff82c",
   "prompts": {},
   "humans": {
     "h_b6e8caf18540da": {
@@ -15,6 +22,16 @@ advent_of_code/2026-kotlin/src/main/resources/2026/day09.sample.txt
     },
     "h_ef1360ede290d4": {
       "author": "Ignacio Casso <ignacio.casso@vonage.com>"
+    }
+  },
+  "sessions": {
+    "s_04dd230f52d5e9": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_356f313e-5998-486d-9d87-c3c1908676e8",
+        "model": "auto"
+      },
+      "human_author": null
     }
   }
 }
