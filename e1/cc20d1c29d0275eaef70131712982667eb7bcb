@@ -1,0 +1,26 @@
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day09.kt
+  s_93d2534fd6b02d::t_909ab70d5db0a4 92-96
+  s_93d2534fd6b02d::t_70fbf727d0a354 136-138,140-146,149,151-153,155-156,162-169,171-172,174
+  s_93d2534fd6b02d::t_72156cf77cfb95 7
+  s_93d2534fd6b02d::t_37751f76cb3664 121-123,125,131,133
+  s_93d2534fd6b02d::t_f5a016482951d3 170,177-195
+  s_93d2534fd6b02d::t_2e29c65045e2c1 98
+  s_93d2534fd6b02d::t_8429b7cb044f7c 59,63,65,67,72-77,79-82,85-91,99-113,124,126-128
+  s_93d2534fd6b02d::t_5267ae30206b77 84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "943d5ef4a20226fc304d08fac628f3424ee2dd7d",
+  "prompts": {},
+  "sessions": {
+    "s_93d2534fd6b02d": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_6f953242-dea0-4336-b2e8-57fcbf4cd4f4",
+        "model": "auto"
+      },
+      "human_author": null
+    }
+  }
+}
