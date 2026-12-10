@@ -1,0 +1,20 @@
+advent_of_code/2026-kotlin/src/main/kotlin/aoc/Day09.kt
+  s_9aa5ebcc80dbd2::t_8cf1c699325e83 376-379
+  s_9aa5ebcc80dbd2::t_ab070ece148a49 270-351
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9f2d08085f5f6b11fde61ab4161a3a831d4e2d60",
+  "prompts": {},
+  "sessions": {
+    "s_9aa5ebcc80dbd2": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_0cc1c8d2-cf13-4b3a-897d-5e353723cbb0",
+        "model": "auto"
+      },
+      "human_author": "Ignacio Casso <ignacio.casso@vonage.com>"
+    }
+  }
+}
